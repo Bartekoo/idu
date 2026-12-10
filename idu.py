@@ -128,7 +128,7 @@ def save_data_to_json(data, filename):
         json.dump(data, json_file, indent=4)
 
 def main():
-    response, session = login("b.p.25630", "-vTv6-Fyxy")
+    response, session = login("", "")
     student_id = get_student_id(session)
     if response.ok:
         schedule = make_schedule(session)
